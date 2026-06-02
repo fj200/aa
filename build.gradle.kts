@@ -45,7 +45,7 @@ dependencies {
      * double check the snakeyaml version.
      * https://github.com/asciidoctor/asciidoctorj-pdf/issues/25
      */
-    implementation("org.snakeyaml:snakeyaml-engine:2.9")
+    implementation("org.snakeyaml:snakeyaml-engine:3.0.1")
     implementation("org.asciidoctor:asciidoctorj:3.0.1") // WARNING: when upgrading asciidoctorj, see comment above about snakeyaml!
     implementation("commons-io:commons-io:2.22.0")
     implementation("io.github.markdown-asciidoc:markdown-to-asciidoc:2.0.1") {
